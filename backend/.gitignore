@@ -1,0 +1,18 @@
+# File cấu hình biến môi trường
+.env
+
+# Thư mục môi trường ảo Python
+venv/
+
+# Các thư mục/file tự động tạo bởi Python
+__pycache__/
+*.pyc
+
+# Các tệp liên quan đến hệ điều hành
+.DS_Store
+
+# Thư mục chứa các gói thư viện Node.js (nếu sau này bạn dùng JS)
+# node_modules/
+
+# File nhật ký và ghi lỗi
+*.log
